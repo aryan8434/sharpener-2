@@ -84,7 +84,7 @@ For full request/response schemas and cURL examples, see [API Reference Manual](
 ## Prerequisites
 Before running this application locally, ensure you have:
 - A modern web browser (Google Chrome, Mozilla Firefox, Microsoft Edge, or Safari).
-- A free API endpoint from [CrudCrud](https://crudcrud.com/) (valid for 24 hours).
+- A free API endpoint from [CrudCrud](https://crudcrud.com/) (valid for 24 hours or 100 requests).
 - (Optional) [Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) in VS Code or `npx live-server` for hot reloading.
 
 ## Getting Started
