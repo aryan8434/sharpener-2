@@ -111,6 +111,7 @@ Before running this application locally, ensure you have:
 - Enter product selling price, product name, and choose a category.
 - Click **Add Product** to submit and save to the database.
 - Click **Delete Product** on any listed item to remove it.
+- The total value updates automatically after each addition or deletion.
 
 ## Documentation & Guides
 Explore the dedicated guides for further information:
