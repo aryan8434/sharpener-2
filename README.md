@@ -79,6 +79,7 @@ For full request/response schemas and cURL examples, see [API Reference Manual](
 - HTML5
 - CSS3
 - JavaScript (Vanilla JS)
+- Axios (HTTP Client via CDN)
 - CrudCrud REST API
 
 ## Prerequisites
