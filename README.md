@@ -172,6 +172,7 @@ Contributions are always welcome!
 5. Open a Pull Request using our [PR Template](.github/PULL_REQUEST_TEMPLATE.md).
 
 ## Project Structure
+- `README.md` - Project overview and setup instructions
 - `index.html` - Application user interface structure
 - `index.js` - Application logic and API integration
 - `indx.css` - Styling and layout
