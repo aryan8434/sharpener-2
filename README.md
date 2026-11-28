@@ -25,6 +25,7 @@ A clean, responsive web-based product management application built for Sharpener
 - [Troubleshooting & FAQ](#troubleshooting--faq)
 - [Contributing](#contributing)
 - [Project Structure](#project-structure)
+- [Support](#support)
 - [License](#license)
 - [Author & Acknowledgments](#author--acknowledgments)
 
