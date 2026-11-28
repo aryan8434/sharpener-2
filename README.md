@@ -75,6 +75,9 @@ The application interfaces with a CrudCrud endpoint supporting standard CRUD ope
 
 For full request/response schemas and cURL examples, see [API Reference Manual](docs/API_REFERENCE.md).
 
+> [!NOTE]
+> Product prices are stored as numeric values and summed client-side.
+
 ## Tech Stack
 - HTML5
 - CSS3
