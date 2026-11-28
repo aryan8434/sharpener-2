@@ -139,6 +139,7 @@ Explore the dedicated guides for further information:
 | Microsoft Edge | 80+ | Fully Supported |
 | Apple Safari | 13+ | Fully Supported |
 | Mobile Browsers | iOS Safari / Chrome Android | Supported |
+| Opera | 67+ | Supported |
 
 ## Roadmap & Upcoming Features
 - [ ] **Category Filtering**: View products separated into categories (Electronics, Food, Skincare).
