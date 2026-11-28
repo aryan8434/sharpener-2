@@ -178,6 +178,7 @@ Contributions are always welcome!
 - `indx.css` - Styling and layout
 - `docs/` - Project documentation and guides
 - `.github/` - Community and contribution templates
+- `package.json` - Project metadata and dependencies
 - `LICENSE` - Open source MIT license
 
 ## Support
