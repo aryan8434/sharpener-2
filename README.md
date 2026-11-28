@@ -194,3 +194,4 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 ## Author & Acknowledgments
 - **Aryan Kumar Raj** - [@aryan8434](https://github.com/aryan8434)
 - Built as part of the Sharpener Web Development curriculum.
+- API mocking powered by [CrudCrud](https://crudcrud.com/).
