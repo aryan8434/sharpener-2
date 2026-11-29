@@ -35,6 +35,7 @@ A clean, responsive web-based product management application built for Sharpener
 - **Product Management**: Add new selling products with selling price and category.
 - **Dynamic Calculation**: Automatic total value calculation across all listed products.
 - **Cloud Synchronization**: Delete product functionality with cloud API synchronization via CrudCrud.
+- **Responsive Layout**: Clean interface adaptable to desktop and mobile viewports.
 
 ## Architecture & Data Flow
 The application follows a client-side single-page architecture with direct RESTful API communication:
