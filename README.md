@@ -150,6 +150,7 @@ Explore the dedicated guides for further information:
 - [ ] **Edit Product Details**: In-place editing modal with `PUT` / `PATCH` endpoint integration.
 - [ ] **Offline Persistence**: Fallback to `localStorage` or `IndexedDB` when network connectivity drops.
 - [ ] **Pagination & Search**: Filter and search through large inventories seamlessly.
+- [ ] **Keyboard Navigation**: Improved focus states and keyboard shortcuts for faster data entry.
 
 ## Troubleshooting & FAQ
 
