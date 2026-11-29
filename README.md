@@ -115,7 +115,7 @@ Before running this application locally, ensure you have:
 > Keep your browser's DevTools Network tab open during development to inspect `GET`, `POST`, and `DELETE` requests to CrudCrud.
 
 ## Usage
-- Enter product selling price, product name, and choose a category.
+- Enter product selling price, product name, and choose a category (e.g., Electronics, Food, or Skincare).
 - Click **Add Product** to submit and save to the database.
 - Click **Delete Product** on any listed item to remove it.
 - The total value updates automatically after each addition or deletion.
