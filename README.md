@@ -38,7 +38,7 @@ A clean, responsive web-based product management application built for Sharpener
 - **Responsive Layout**: Clean interface adaptable to desktop and mobile viewports.
 
 ## Architecture & Data Flow
-The application follows a client-side single-page architecture with direct RESTful API communication:
+The application follows a client-side single-page architecture with direct RESTful API communication and loads saved items via `GET /products` on page load:
 
 ```
 +-------------------------------------------------------------+
