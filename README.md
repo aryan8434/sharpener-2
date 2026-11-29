@@ -194,6 +194,8 @@ Contributions are always welcome!
 ## Support
 If you run into issues or have feature suggestions, open a [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md) or [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md) in the repository.
 
+For security-related concerns, please follow the instructions in [Security Policy](docs/SECURITY.md).
+
 ## License
 Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
