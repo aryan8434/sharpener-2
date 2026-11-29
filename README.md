@@ -70,7 +70,8 @@ The application interfaces with a CrudCrud endpoint supporting standard CRUD ope
 {
   "_id": "64fe091c323f4003e83fa123",
   "name": "Wireless Mechanical Keyboard",
-  "price": 2499
+  "price": 2499,
+  "category": "Electronics"
 }
 ```
 
