@@ -109,7 +109,7 @@ Before running this application locally, ensure you have:
    ```
 4. Launch the application:
    - Double click `index.html` to open in browser, or
-   - Right-click `index.html` in VS Code and select **Open with Live Server**.
+   - Right-click `index.html` in VS Code and select **Open with Live Server**, or run `npx live-server` in the project directory.
 
 > [!TIP]
 > Keep your browser's DevTools Network tab open during development to inspect `GET`, `POST`, and `DELETE` requests to CrudCrud.
