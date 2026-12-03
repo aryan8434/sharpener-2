@@ -119,6 +119,7 @@ Before running this application locally, ensure you have:
 - Click **Add Product** to submit and save to the database.
 - Click **Delete Product** on any listed item to remove it.
 - The total value updates automatically after each addition or deletion.
+- Ensure both product name and selling price are filled before submitting.
 
 ## Documentation & Guides
 Explore the dedicated guides for further information:
