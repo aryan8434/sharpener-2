@@ -176,6 +176,7 @@ Explore the dedicated guides for further information:
 ### 5. Add or Delete Buttons Do Nothing
 - Open DevTools (`F12`) and verify that `index.js` and the Axios CDN script loaded without `404` or syntax errors.
 - Check the Network tab for failed `POST` or `DELETE` requests returning `404` or `429`.
+- Confirm the list is not simply empty on a newly created CrudCrud endpoint.
 
 ## Contributing
 Contributions are always welcome!
