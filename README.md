@@ -144,6 +144,7 @@ Explore the dedicated guides for further information:
 | Mobile Browsers | iOS Safari / Chrome Android | Supported |
 | Opera | 67+ | Supported |
 | Brave | 1.10+ | Supported |
+| Vivaldi | 3.0+ | Supported |
 
 ## Roadmap & Upcoming Features
 - [ ] **Category Filtering**: View products separated into categories (Electronics, Food, Skincare).
