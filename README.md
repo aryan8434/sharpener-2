@@ -133,6 +133,7 @@ Explore the dedicated guides for further information:
 - **Data Attributes (`data-price`)**: Keeps numeric item values directly on DOM elements for high-speed calculation without re-parsing text strings.
 - **Asynchronous Execution**: Uses non-blocking Axios promise chains (`then` / `catch`) to prevent UI freezes during network requests.
 - **Optimized DOM Appends**: Dynamically builds list nodes in memory before appending to minimize layout recalculations and reflows.
+- **Graceful Error Handling**: Catches and logs API request failures without crashing the UI.
 
 ## Browser Compatibility
 
