@@ -184,7 +184,7 @@ Contributions are always welcome!
 2. Create your Feature Branch (`git checkout -b feature/NewFeature`).
 3. Commit your Changes (`git commit -m 'feat: add some NewFeature'`). Use [Conventional Commits](https://www.conventionalcommits.org/) prefixes (`feat:`, `fix:`, `docs:`, `chore:`) where possible.
 4. Push to the Branch (`git push origin feature/NewFeature`).
-5. Open a Pull Request using our [PR Template](.github/PULL_REQUEST_TEMPLATE.md).
+5. Open a Pull Request using our [PR Template](.github/PULL_REQUEST_TEMPLATE.md) and link any related issue.
 
 ## Project Structure
 - `README.md` - Project overview and setup instructions
