@@ -129,6 +129,9 @@ Explore the dedicated guides for further information:
 - 🔒 [Security Policy](docs/SECURITY.md) - Security guidelines and vulnerability reporting.
 - 📜 [Changelog](docs/CHANGELOG.md) - Version release history and notable changes.
 
+> [!TIP]
+> Review the [Testing & QA Guide](docs/TESTING.md) before opening a pull request.
+
 ## Performance & Best Practices
 - **Data Attributes (`data-price`)**: Keeps numeric item values directly on DOM elements for high-speed calculation without re-parsing text strings.
 - **Asynchronous Execution**: Uses non-blocking Axios promise chains (`then` / `catch`) to prevent UI freezes during network requests.
