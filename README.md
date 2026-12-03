@@ -62,7 +62,7 @@ The application interfaces with a CrudCrud endpoint supporting standard CRUD ope
 | Method | Endpoint | Description | Payload / Response |
 | :--- | :--- | :--- | :--- |
 | `GET` | `/products` | Retrieves all existing product records | Returns `Product[]` array |
-| `POST` | `/products` | Creates a new product record | Body: `{ name: string, price: number }` |
+| `POST` | `/products` | Creates a new product record | Body: `{ name: string, price: number, category: string }` |
 | `DELETE` | `/products/:id` | Deletes the specified product by unique `_id` | Status `200 OK` on success |
 
 ### Product Object Schema
