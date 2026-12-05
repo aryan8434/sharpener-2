@@ -35,3 +35,4 @@ Add any other context about the problem here (e.g. active CrudCrud endpoint stat
 **Pre-Submission Checks**
 - [ ] I checked the browser DevTools Console and Network tabs for errors.
 - [ ] I confirmed the CrudCrud endpoint URL in `index.js` is not expired.
+- [ ] I tested in an incognito/private window to rule out browser extensions.
