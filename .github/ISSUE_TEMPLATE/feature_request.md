@@ -27,3 +27,6 @@ Indicate whether this is a minor enhancement, quality-of-life improvement, or co
 
 **Target Area**
 Specify the area most affected (e.g., UI / Form, API Integration, Styling, Documentation).
+
+**Mockup / Reference**
+Optional links, sketches, or examples of similar behavior.
