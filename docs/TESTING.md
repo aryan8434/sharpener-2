@@ -92,3 +92,12 @@ This document outlines the testing workflow and manual test plan for **E-Commerc
 - **Expected Result**:
   - All three products remain listed after the reload.
   - The Total Value matches the exact sum of all three prices.
+
+---
+
+### TC-09: Page Reload Preserves Total Value
+- **Steps**:
+  1. Add a product priced at `500` and note the Total Value.
+  2. Reload the browser tab (`F5` or `Ctrl+R`).
+- **Expected Result**:
+  - The Total Value after reload equals the exact same sum as before the reload.
