@@ -79,3 +79,4 @@ After deploying to any static host, verify the following:
 
 - **404 on Assets or Scripts**: Ensure `index.html`, `index.js`, and CSS files are in the repository root and referenced with relative paths.
 - **API Requests Failing on Live Site**: Verify that `apiUrl` in `index.js` uses `https://` (not `http://`) and that the CrudCrud token has not expired.
+- **GitHub Pages Propagation Delay**: Allow 1–2 minutes after pushing to `main` before hard-refreshing (`Ctrl+Shift+R`) the live URL.
