@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Documentation
 - Added rate limit details, local preview instructions, zero/decimal price test case, and data retention notes.
+- Updated request headers summary, deployment troubleshooting, and community issue/PR templates.
 
 ---
 
