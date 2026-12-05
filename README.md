@@ -206,7 +206,7 @@ For security-related concerns, please follow the instructions in [Security Polic
 For API details and endpoints, see [API Reference](docs/API_REFERENCE.md).
 
 ## License
-Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information. Contributions are licensed under the same MIT terms.
 
 ## Author & Acknowledgments
 - **Aryan Kumar Raj** - [@aryan8434](https://github.com/aryan8434)
