@@ -126,3 +126,6 @@ When interacting with the CrudCrud API, the following HTTP error statuses may oc
 | :--- | :--- | :--- |
 | `Accept: application/json` | `GET` | Requests JSON-formatted product list |
 | `Content-Type: application/json` | `POST` | Indicates JSON payload when creating a product |
+
+> [!TIP]
+> Axios automatically sets `Content-Type: application/json` when passing a JavaScript object to `axios.post()`.
